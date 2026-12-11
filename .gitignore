@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.joblib
+data/raw/
+*.zip
+*.pcap
+*.pcapng
+*.aux
+*.log
+*.bbl
+*.blg
+*.synctex.gz

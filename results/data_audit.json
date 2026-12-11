@@ -1,0 +1,13 @@
+{
+  "train_before_cleaning": 149997,
+  "test_before_cleaning": 60002,
+  "train_after_cleaning": 149994,
+  "test_after_cleaning": 60001,
+  "cross_split_duplicate_rows": 11763,
+  "train_final": 149994,
+  "test_final": 48238,
+  "train_benign": 4263,
+  "train_attack": 145731,
+  "test_benign": 613,
+  "test_attack": 47625
+}
